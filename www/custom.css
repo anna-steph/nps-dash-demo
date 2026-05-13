@@ -1,0 +1,251 @@
+/* ============================================================
+   NPS Shiny Demo — custom.css
+   National Park Service-inspired theme layered over shinytheme("lumen")
+   Load via tags$head(tags$link(rel="stylesheet", type="text/css", href="custom.css"))
+   ============================================================ */
+
+/* --- Palette reference (for maintainers) -------------------
+   Forest green  : #2d6a4f
+   Deep green    : #1b4332
+   Sage          : #52796f
+   Parchment     : #f5f0e8
+   Warm white    : #fafaf8
+   Brown         : #6b4c2a
+   Slate blue    : #4a6fa5
+   Light sage    : #d8e8e1
+   ---------------------------------------------------------- */
+
+/* --- Page background --------------------------------------- */
+body {
+  background-color: #fafaf8;
+  color: #2c2c2a;
+}
+
+/* --- Navbar ----------------------------------------------- */
+.navbar {
+  background-color: #1b4332 !important;
+  border-color: #1b4332 !important;
+}
+
+.navbar .navbar-brand,
+.navbar-default .navbar-brand {
+  color: #f5f0e8 !important;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.navbar-default .navbar-nav > li > a {
+  color: #d8e8e1 !important;
+}
+
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > li > a:focus {
+  color: #ffffff !important;
+  background-color: #2d6a4f !important;
+}
+
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: #ffffff !important;
+  background-color: #2d6a4f !important;
+}
+
+/* --- Sidebar panel ---------------------------------------- */
+.well {
+  background-color: #f5f0e8;
+  border: 1px solid #d8e8e1;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+/* --- Sidebar labels and text ------------------------------ */
+.well label,
+.well .control-label,
+.well h3,
+.well h4 {
+  color: #1b4332;
+  font-weight: 500;
+}
+
+/* --- Buttons ---------------------------------------------- */
+.btn-default {
+  background-color: #2d6a4f;
+  border-color: #1b4332;
+  color: #ffffff;
+  border-radius: 4px;
+}
+
+.btn-default:hover,
+.btn-default:focus {
+  background-color: #1b4332;
+  border-color: #1b4332;
+  color: #ffffff;
+}
+
+/* Action buttons (Refresh, README, Reset, Save) */
+.btn.action-button {
+  background-color: #2d6a4f;
+  border-color: #1b4332;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 13px;
+  padding: 5px 14px;
+}
+
+.btn.action-button:hover {
+  background-color: #1b4332;
+  color: #ffffff;
+}
+
+/* Download button */
+.btn.shiny-download-link {
+  background-color: #4a6fa5;
+  border-color: #365480;
+  color: #ffffff;
+  border-radius: 4px;
+  font-size: 13px;
+  padding: 5px 14px;
+}
+
+.btn.shiny-download-link:hover {
+  background-color: #365480;
+  color: #ffffff;
+}
+
+/* --- Checkboxes ------------------------------------------- */
+input[type="checkbox"]:checked {
+  accent-color: #2d6a4f;
+}
+
+/* --- Slider ----------------------------------------------- */
+.irs--shiny .irs-bar,
+.irs--shiny .irs-bar--single {
+  background: #2d6a4f;
+  border-top: 1px solid #1b4332;
+  border-bottom: 1px solid #1b4332;
+}
+
+.irs--shiny .irs-from,
+.irs--shiny .irs-to,
+.irs--shiny .irs-single {
+  background: #2d6a4f;
+}
+
+.irs--shiny .irs-handle {
+  border: 3px solid #2d6a4f;
+}
+
+.irs--shiny .irs-handle:hover,
+.irs--shiny .irs-handle.state_hover {
+  border-color: #1b4332;
+}
+
+/* --- Page titles ------------------------------------------ */
+.titlePanel h2,
+h2 {
+  color: #1b4332;
+  font-weight: 600;
+  border-bottom: 2px solid #d8e8e1;
+  padding-bottom: 6px;
+  margin-bottom: 16px;
+}
+
+h3 {
+  color: #2d6a4f;
+  font-weight: 500;
+}
+
+/* --- DT table header -------------------------------------- */
+table.dataTable thead th,
+table.dataTable thead td {
+  background-color: #2d6a4f;
+  color: #ffffff;
+  border-bottom: 2px solid #1b4332;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+/* Filter row below header */
+table.dataTable thead tr.odd th,
+table.dataTable thead input {
+  background-color: #f5f0e8;
+}
+
+/* Row hover */
+table.dataTable tbody tr:hover {
+  background-color: #d8e8e1 !important;
+}
+
+/* Alternating row stripe */
+table.dataTable.stripe tbody tr.odd,
+table.dataTable.display tbody tr.odd {
+  background-color: #f9f6f0;
+}
+
+/* --- DT / DataTable pagination and info ------------------- */
+.dataTables_wrapper .dataTables_paginate .paginate_button.current,
+.dataTables_wrapper .dataTables_paginate .paginate_button.current:hover {
+  background: #2d6a4f !important;
+  border-color: #1b4332 !important;
+  color: #ffffff !important;
+  border-radius: 4px;
+}
+
+.dataTables_wrapper .dataTables_paginate .paginate_button:hover {
+  background: #d8e8e1 !important;
+  border-color: #52796f !important;
+  color: #1b4332 !important;
+  border-radius: 4px;
+}
+
+/* --- Notification popups (README) ------------------------- */
+.shiny-notification {
+  background-color: #f5f0e8;
+  border-left: 4px solid #2d6a4f;
+  color: #1b4332;
+  border-radius: 4px;
+  font-size: 13px;
+  max-width: 420px;
+}
+
+.shiny-notification-message {
+  background-color: #f5f0e8;
+  border-left: 4px solid #2d6a4f;
+}
+
+/* --- Timestamp text --------------------------------------- */
+.shiny-text-output {
+  color: #52796f;
+  font-size: 12px;
+  font-style: italic;
+}
+
+/* --- Spinner (overrides the color set in withSpinner) ----- */
+.shiny-spinner-output-container .sk-circle .sk-child::before {
+  background-color: #2d6a4f;
+}
+
+/* --- Selectize inputs ------------------------------------- */
+.selectize-input.focus {
+  border-color: #2d6a4f !important;
+  box-shadow: 0 0 0 2px rgba(45, 106, 79, 0.2) !important;
+}
+
+.selectize-dropdown-content .option.active {
+  background-color: #d8e8e1 !important;
+  color: #1b4332 !important;
+}
+
+.selectize-dropdown-content .option.selected {
+  background-color: #2d6a4f !important;
+  color: #ffffff !important;
+}
+
+/* --- Numeric input focus ---------------------------------- */
+input[type="number"]:focus,
+input[type="text"]:focus {
+  border-color: #2d6a4f;
+  box-shadow: 0 0 0 2px rgba(45, 106, 79, 0.2);
+  outline: none;
+}
